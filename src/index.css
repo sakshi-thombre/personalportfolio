@@ -19,3 +19,6 @@ body{background:#fffaf5}
 .journey-aside{background:linear-gradient(145deg,#fce2e2,#f8ecdc)}.timeline-title small,.timeline-body{color:#504350}.skills{background:linear-gradient(125deg,#eaf4e7,#f5f2dc)}.skills-layout>div:first-child>p{color:#415044}.skills-table>div>span{color:#455d49}.achievement-grid>div{border-color:#e7dce1}.learning{background:linear-gradient(115deg,#fbe5e5,#f7e8f3)}.contact{background:linear-gradient(120deg,#f4e6f4,#fce9dc)}.contact-main p{color:#504251}.modal{background:#fffaf7;color:#342b36}.modal-backdrop{background:rgba(75,54,75,.42)}.modal-intro,.modal-section p{color:#493d49}.tag-row span{background:#f4e8f4;color:#49374d}.copy-button{color:#493b49}
 @media(max-width:1250px){.hero:before{left:-50px;right:-50px}}
 @media(max-width:800px){.hero:before{left:-20px;right:-20px}.about-explore{grid-template-columns:1fr;gap:15px}.navigation{background:#fffaf7}}
+.modal-project-links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.modal-project-links .button{margin-top:30px}
+@media(max-width:480px){.modal-project-links{align-items:flex-start;flex-direction:column;gap:10px}.modal-project-links .button+ .button{margin-top:0}}
