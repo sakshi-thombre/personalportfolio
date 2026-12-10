@@ -1,16 +1,49 @@
-# React + Vite
+# Sakshi Thombre — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**CSE Sophomore @ MIT BLR** · Interested in AI, technology, and building things that are useful.
 
-Currently, two official plugins are available:
+[Explore the live portfolio ↗](https://sakshi-thombre.github.io/personalportfolio/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A personal space for the projects, experiences, and ideas that are shaping my journey in computer science. Designed with a light pastel palette, interactive details, and room to grow as I keep learning and building.
 
-## React Compiler
+## What's inside
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Selected projects**, including a featured walkthrough of Kriti, an AI-powered merchant platform.
+- **My journey**, from studying at MIT Bengaluru to internship experience and hackathons.
+- **Skills and interests**, covering programming, web development, AI, and the tools I use.
+- **Achievements and events**, plus ways to get in touch.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** and **Vite**
+- **Tailwind CSS** and custom CSS
+- **Framer Motion** for animation
+- **Lucide React** for icons
+- **GitHub Pages** for deployment
+
+## Run it locally
+
+You'll need [Node.js](https://nodejs.org/) (version 22 is used in the deployment workflow) and npm.
+
+```bash
+git clone https://github.com/sakshi-thombre/personalportfolio.git
+cd personalportfolio
+npm install
+npm run dev
+```
+
+Open the local address shown in your terminal. Other useful commands:
+
+```bash
+npm run build    # Create a production build
+npm run preview  # Preview the production build locally
+npm run lint     # Check the code with ESLint
+```
+
+## Updating the site
+
+Project details and page content are in `src/App.jsx`; styling is in `src/index.css`. Changes pushed to the `main` branch are built and deployed to GitHub Pages through the workflow in `.github/workflows/deploy.yml`.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sakshi-thombre-501602378) · [GitHub](https://github.com/sakshi-thombre) · [Email](mailto:sakshithombre07@gmail.com)
